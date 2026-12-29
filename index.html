@@ -1,12 +1,36 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Meri Pehli Website</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rana Kamil | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.6}
+section{max-width:800px;margin:auto;padding:64px 24px;text-align:center}
+h1{font-size:clamp(2.2rem,8vw,4rem)} h1 span{color:#2dd4bf}
+h2{margin-bottom:24px}
+.btn{display:inline-block;margin-top:24px;padding:12px 26px;border-radius:30px;background:#2dd4bf;color:#0d1117;font-weight:700;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+footer{text-align:center;padding:24px;color:#8b949e}
+</style>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:40px">
-  <h1>Assalam o Alaikum!</h1>
-  <p>Hn Bhai abhi sekh raha ho.</p>
+<body>
+<section>
+  <h1>Assalam o Alaikum,<br>main <span>Rana Kamil</span></h1>
+  <p>Main websites banana seekh raha hoon.</p>
+  <a class="btn" href="#projects">Mere projects</a>
+</section>
+<section id="projects">
+  <h2>Mere Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Project 1</h3><p>Yahan apne project ki detail likhein.</p></div>
+    <div class="card"><h3>Project 2</h3><p>Yahan apne project ki detail likhein.</p></div>
+    <div class="card"><h3>Project 3</h3><p>Yahan apne project ki detail likhein.</p></div>
+  </div>
+</section>
+<footer>© 2026 Rana Kamil</footer>
 </body>
 </html>
